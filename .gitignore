@@ -1,0 +1,21 @@
+# Swift / Xcode
+.build/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+*.resolved
+.swiftpm/
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code
+.claude/
